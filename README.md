@@ -68,7 +68,7 @@ Despite using multi-threading, the speedup is not linear (i.e., 2 threads did no
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/seif1436/HPC-WordCount-Threading.git](https://github.com/seif1436/HPC-WordCount-Threading.git)
+    git clone https://github.com/muhamedessamz/HPC-WordCount-Threading.git
     cd HPC-WordCount-Threading
     ```
 
