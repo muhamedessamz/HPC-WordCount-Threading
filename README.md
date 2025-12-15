@@ -84,8 +84,8 @@ Despite using multi-threading, the speedup is not linear (i.e., 2 threads did no
 
 | Name | Role |
 | :--- | :--- |
-| **Seif El-Din Mohamed** | Lead Developer & Analysis |
 | **Mohamed Essam** | Implementation & Testing |
+| **Seif El-Din Mohamed** | Lead Developer & Analysis |
 | **Mohamed Medhat** | Research & Documentation |
 | **Saeed Waled Saeed** | Data Preparation & Validation |
 
@@ -94,5 +94,5 @@ Despite using multi-threading, the speedup is not linear (i.e., 2 threads did no
 ---
 
 <p align="center">
-  Made with ❤️ by Zagazig University Students
+  HPC Course 2025 "CS400"
 </p>
